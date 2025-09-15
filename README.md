@@ -1,4 +1,4 @@
-# Stacks Memecoins ↔ ICP Bridge
+# Stacks ↔ ICP Bridge
 
 A trustless bridge connecting Stacks memecoin communities with ICP's Odin.fun ecosystem, plus AI DAO token interoperability for the next generation of agentic communities.
 
